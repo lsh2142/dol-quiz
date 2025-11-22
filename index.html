@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>이예준의 돌잔치</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="images/birthday_icon.png" alt="돌잔치 아이콘" id="header-icon">
+        <h1>이예준 아가의 돌잔치에 오신 것을 환영합니다!</h1>
+    </header>
+
+    <main id="quiz-container">
+        <div id="welcome-screen">
+            <h2>예준이 돌잔치 퀴즈쇼!</h2>
+            <p>예준이에 대해 얼마나 알고 계신가요?</p>
+            <p>퀴즈를 풀고 예준이의 첫 생일을 함께 축하해주세요!</p>
+            <button id="start-btn">퀴즈 시작하기</button>
+        </div>
+
+        <div id="quiz-screen" class="hidden">
+            <div id="question-area">
+                <!-- 퀴즈 질문과 보기가 여기에 동적으로 생성됩니다. -->
+            </div>
+            <button id="prev-btn">이전 문제</button>
+            <button id="next-btn">다음 문제</button>
+        </div>
+
+        <div id="result-screen" class="hidden">
+            <h2>퀴즈 끝!</h2>
+            <p>참여해주셔서 감사합니다!</p>
+            <p>예준이의 첫 생일을 함께 축하해주세요!</p>
+            <button id="retry-btn">처음으로</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
